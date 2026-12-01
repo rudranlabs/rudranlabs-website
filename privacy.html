@@ -4,20 +4,25 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Rudran Labs Inc.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{fontFamily:{sans:['"Instrument Sans"','system-ui','sans-serif']},colors:{paper:'#F7F6F2',ink:'#141413',inkSec:'#52524E'}}}}</script>
+  <style>body{background:#F7F6F2;color:#141413}.hairline{border-color:rgba(20,20,19,.10)}</style>
 </head>
-<body class="bg-slate-950 text-slate-100 antialiased">
-  <header class="border-b border-slate-800/80">
-    <div class="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
-      <a href="/" class="font-semibold text-white">Rudran Labs Inc.</a>
-      <a href="/" class="text-sm text-slate-300 hover:text-white">Back to Home</a>
+<body class="font-sans antialiased">
+  <header class="border-b hairline">
+    <div class="max-w-[820px] mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="/" class="font-medium text-[15px] text-ink">Rudran Labs Inc.</a>
+      <a href="/" class="text-[14px] text-inkSec hover:text-ink transition-colors duration-150">Back to home</a>
     </div>
   </header>
-  <main class="max-w-4xl mx-auto px-6 py-16 space-y-6 text-sm text-slate-300 leading-relaxed">
-    <h1 class="text-3xl font-semibold text-white">Privacy Policy</h1>
-    <p>Effective Date: December 1, 2026</p>
+  <main class="max-w-[820px] mx-auto px-6 py-16 space-y-5 text-[14px] text-inkSec leading-relaxed">
+    <h1 class="text-[32px] font-semibold tracking-[-0.03em] text-ink">Privacy policy</h1>
+    <p>Effective date: December 1, 2026</p>
     <p>Rudran Labs Inc. (a federal corporation incorporated in Canada) operates rudranlabs.com. We collect only the contact information you voluntarily provide via email or scheduling requests to respond to business inquiries.</p>
-    <p>We do not sell personal information or run third-party advertising trackers on this website. To request deletion of your contact information, email <a href="mailto:hello@rudranlabs.com" class="text-emerald-400">hello@rudranlabs.com</a>.</p>
+    <p>We do not sell personal information or run third-party advertising trackers on this website. To request deletion of your contact information, email <a href="mailto:hello@rudranlabs.com" class="text-ink underline">hello@rudranlabs.com</a>.</p>
   </main>
 </body>
 </html>

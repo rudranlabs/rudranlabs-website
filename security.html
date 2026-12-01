@@ -4,24 +4,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Security &amp; Data Handling — Rudran Labs Inc.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{fontFamily:{sans:['"Instrument Sans"','system-ui','sans-serif']},colors:{paper:'#F7F6F2',ink:'#141413',inkSec:'#52524E',inkMute:'#787772'}}}}</script>
+  <style>body{background:#F7F6F2;color:#141413}.hairline{border-color:rgba(20,20,19,.10)}</style>
 </head>
-<body class="bg-slate-950 text-slate-100 antialiased">
-  <header class="border-b border-slate-800/80">
-    <div class="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
-      <a href="/" class="font-semibold text-white">Rudran Labs Inc.</a>
-      <a href="/" class="text-sm text-slate-300 hover:text-white">Back to Home</a>
+<body class="font-sans antialiased">
+  <header class="border-b hairline">
+    <div class="max-w-[820px] mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="/" class="font-medium text-[15px] text-ink">Rudran Labs Inc.</a>
+      <a href="/" class="text-[14px] text-inkSec hover:text-ink transition-colors duration-150">Back to home</a>
     </div>
   </header>
-  <main class="max-w-4xl mx-auto px-6 py-16 space-y-8">
-    <h1 class="text-3xl font-semibold text-white">Security &amp; Data Handling</h1>
-    <p class="text-slate-300 leading-relaxed">Rudran Labs Inc. designs evaluation pilots to minimize data exposure from day one.</p>
-    <ul class="space-y-4 text-slate-300 text-sm leading-relaxed">
-      <li><strong class="text-white">Synthetic-data-first:</strong> Whenever possible, we build test suites using anonymized schemas and synthetic fixtures rather than production customer records.</li>
-      <li><strong class="text-white">Isolated sandboxes:</strong> Every evaluation task executes inside an isolated, resettable sandbox with mocked external APIs and zero access to your production credentials.</li>
-      <li><strong class="text-white">Zero retention &amp; no training:</strong> Client traces, prompts, and tool schemas are never used to train third-party or internal models and are deleted upon pilot completion unless retained under an active regression agreement.</li>
-      <li><strong class="text-white">Legal protection:</strong> A standard Mutual NDA and Pilot Services Agreement covering confidentiality and IP ownership are available prior to sharing any technical details.</li>
-    </ul>
+  <main class="max-w-[820px] mx-auto px-6 py-16 space-y-8">
+    <h1 class="text-[32px] font-semibold tracking-[-0.03em] text-ink">Security and data handling</h1>
+    <p class="text-[15px] text-inkSec leading-relaxed">Rudran Labs Inc. designs evaluation pilots to minimize data exposure from day one.</p>
+    <div class="bg-white border hairline rounded-[8px] divide-y hairline text-[14px] text-inkSec leading-relaxed">
+      <div class="p-5"><span class="font-medium text-ink">Synthetic-data-first:</span> Whenever possible, we build test suites using anonymized schemas and synthetic fixtures rather than production customer records.</div>
+      <div class="p-5"><span class="font-medium text-ink">Isolated sandboxes:</span> Every evaluation task executes inside an isolated, resettable sandbox with mocked external APIs and zero access to your production credentials.</div>
+      <div class="p-5"><span class="font-medium text-ink">Zero retention and no training:</span> Client traces, prompts, and tool schemas are never used to train third-party or internal models and are deleted upon pilot completion unless retained under an active regression agreement.</div>
+      <div class="p-5"><span class="font-medium text-ink">Legal protection:</span> A standard Mutual NDA and Pilot Services Agreement covering confidentiality and IP ownership are available prior to sharing any technical details.</div>
+    </div>
   </main>
 </body>
 </html>
