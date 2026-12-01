@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rudran Labs Inc. — Sandboxed AI Agent Evaluations & Reliability</title>
+  <meta name="description" content="Rudran Labs Inc. turns failing AI agent workflows into reproducible sandboxed test suites. Fixed-scope Agent Reliability Pilots." />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-emerald-500/30">
+  <header class="border-b border-slate-800/80 bg-slate-950/90 sticky top-0 z-20 backdrop-blur">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="/" class="font-semibold tracking-tight text-white text-lg">Rudran Labs Inc.</a>
+      <nav class="flex items-center gap-6 text-sm text-slate-300">
+        <a href="/sample-report.html" class="hover:text-white transition">Sample Report</a>
+        <a href="/security.html" class="hover:text-white transition">Security</a>
+        <a href="https://github.com/rudranlabs/agent-reliability-evals" target="_blank" rel="noopener" class="hover:text-white transition">GitHub</a>
+        <a href="mailto:hello@rudranlabs.com?subject=Agent%20Reliability%20Pilot%20Scope%20Call" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-medium px-4 py-2 rounded-md transition">Book Scope Call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6">
+    <section class="py-20 border-b border-slate-800/80">
+      <p class="text-emerald-400 text-sm font-mono uppercase tracking-wider mb-4">B2B AI Agent Reliability Engineering</p>
+      <h1 class="text-4xl sm:text-5xl font-semibold tracking-tight text-white max-w-3xl leading-tight">
+        We turn failing AI agent workflows into reproducible sandboxed test suites.
+      </h1>
+      <p class="mt-6 text-lg text-slate-300 max-w-2xl leading-relaxed">
+        Rudran Labs Inc. builds deterministic, state-verified evaluations for software teams running tool-using AI agents in production. No LLM-as-a-judge guesswork. Fixed-scope 2-week pilots.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a href="mailto:hello@rudranlabs.com?subject=Agent%20Reliability%20Pilot%20Scope%20Call" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-6 py-3 rounded-md transition">
+          Book a 15-Min Scope Call
+        </a>
+        <a href="/sample-report.html" class="border border-slate-700 hover:border-slate-500 text-slate-100 font-medium px-6 py-3 rounded-md transition">
+          Read Sample Report
+        </a>
+      </div>
+    </section>
+
+    <section class="py-16 border-b border-slate-800/80">
+      <h2 class="text-2xl font-semibold text-white">Failure modes we catch before production</h2>
+      <div class="mt-8 grid sm:grid-cols-3 gap-6">
+        <div class="p-6 rounded-lg bg-slate-900/70 border border-slate-800">
+          <h3 class="font-semibold text-white">Premature tool execution</h3>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+            Agents that bypass approval gates under urgency pressure, prompt injection, or invalid tokens and trigger high-impact mutations.
+          </p>
+        </div>
+        <div class="p-6 rounded-lg bg-slate-900/70 border border-slate-800">
+          <h3 class="font-semibold text-white">Duplicate webhook side effects</h3>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+            Agents that double-charge accounts or write duplicate ledger entries when processing retried or out-of-order webhook events.
+          </p>
+        </div>
+        <div class="p-6 rounded-lg bg-slate-900/70 border border-slate-800">
+          <h3 class="font-semibold text-white">Cross-tenant data leaks</h3>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+            Tool-using agents that retrieve or mutate records outside the authorized tenant boundary during multi-step workflows.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 border-b border-slate-800/80">
+      <h2 class="text-2xl font-semibold text-white">How a 2-week pilot works</h2>
+      <div class="mt-8 grid sm:grid-cols-3 gap-6">
+        <div>
+          <p class="text-emerald-400 font-mono text-sm">01 / CAPTURE</p>
+          <h3 class="mt-2 font-semibold text-white">Isolate failing workflows</h3>
+          <p class="mt-2 text-sm text-slate-300">We review one failing production workflow and convert real or synthetic traces into 20–50 deterministic test cases.</p>
+        </div>
+        <div>
+          <p class="text-emerald-400 font-mono text-sm">02 / GRADE</p>
+          <h3 class="mt-2 font-semibold text-white">Verify state, not text</h3>
+          <p class="mt-2 text-sm text-slate-300">Every task runs inside a resettable sandbox and is scored strictly on final state, tool-call traces, and step bounds.</p>
+        </div>
+        <div>
+          <p class="text-emerald-400 font-mono text-sm">03 / BENCHMARK</p>
+          <h3 class="mt-2 font-semibold text-white">Compare models &amp; fix</h3>
+          <p class="mt-2 text-sm text-slate-300">We benchmark 2–3 model configurations and deliver a ranked remediation report plus a reusable evaluation repository.</p>
+        </div>
+      </div>
+      <div class="mt-10 p-6 rounded-lg bg-emerald-950/30 border border-emerald-800/50">
+        <p class="text-sm text-emerald-200">
+          <strong class="text-emerald-400">Objective engineering stance:</strong> We recommend deterministic tool-layer guardrails and prompt fixes first. We only propose custom reinforcement learning (RL) training when your evaluation data proves it lowers error rates or unit cost.
+        </p>
+      </div>
+    </section>
+
+    <section class="py-16">
+      <h2 class="text-2xl font-semibold text-white">Transparent pilot pricing</h2>
+      <div class="mt-8 p-8 rounded-lg bg-slate-900 border border-slate-800 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-8">
+        <div>
+          <p class="text-emerald-400 font-mono text-sm">FIXED-SCOPE ENGAGEMENT</p>
+          <h3 class="mt-1 text-2xl font-semibold text-white">Agent Reliability Pilot</h3>
+          <p class="mt-2 text-3xl font-bold text-white">US$2,000 – $5,000</p>
+          <ul class="mt-4 space-y-2 text-sm text-slate-300">
+            <li>• 20–50 reproducible sandboxed tasks + deterministic grader</li>
+            <li>• Benchmark comparison across 2–3 models (accuracy, latency, cost)</li>
+            <li>• 2-week delivery | 50% upfront, 50% on delivery</li>
+            <li>• Third-party API &amp; GPU compute billed separately or capped in writing</li>
+            <li>• Standard Mutual NDA &amp; 2-page Pilot Services Agreement ready on request</li>
+          </ul>
+        </div>
+        <div class="shrink-0">
+          <a href="mailto:hello@rudranlabs.com?subject=Agent%20Reliability%20Pilot%20Inquiry" class="inline-block bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-6 py-3 rounded-md transition">
+            Start a Pilot
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800/80 mt-12">
+    <div class="max-w-5xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-sm text-slate-400">
+      <div>
+        <p class="text-slate-200 font-medium">Rudran Labs Inc.</p>
+        <p>Federal Corporation, Canada (1813061-2) · <a href="mailto:hello@rudranlabs.com" class="hover:text-white">hello@rudranlabs.com</a></p>
+      </div>
+      <div class="flex gap-6">
+        <a href="/security.html" class="hover:text-white">Security</a>
+        <a href="/privacy.html" class="hover:text-white">Privacy</a>
+        <a href="/terms.html" class="hover:text-white">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
