@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Reliability Pilot Offer Sheet — Rudran Labs Inc.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background: #F7F6F2; color: #141413; font-family: "Instrument Sans", system-ui, sans-serif; }
+    .font-mono-code { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+    @media print {
+      body { background: #FFFFFF; }
+      .no-print { display: none !important; }
+      .sheet { border: none !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; }
+    }
+  </style>
+</head>
+<body class="py-8 px-4 sm:px-6">
+  <div class="max-w-[780px] mx-auto">
+    <div class="no-print flex items-center justify-between gap-4 mb-6">
+      <a href="/" class="text-[14px] text-[#5C5B57] hover:text-[#141413]">← Back to Rudran Labs Inc.</a>
+      <button onclick="window.print()" class="inline-flex items-center gap-2 h-9 px-4 rounded-[6px] bg-[#141413] text-[#F7F6F2] text-[13px] font-medium hover:bg-[#2B2B28]">
+        Save / Print as PDF
+      </button>
+    </div>
+
+    <article class="sheet bg-white border border-[#141413]/20 rounded-[8px] p-8 sm:p-10 shadow-sm">
+      <header class="border-b border-[#141413]/15 pb-5">
+        <p class="font-mono-code text-[12px] text-[#5C5B57]">Fixed-Scope Pilot Offer Sheet</p>
+        <h1 class="mt-1 text-[28px] font-semibold tracking-[-0.02em]">Agent Reliability Pilot</h1>
+        <p class="mt-1 text-[13px] text-[#5C5B57]">Rudran Labs Inc. · Federal Corporation, Canada (1813061-2) · rudranlabs.com · hello@rudranlabs.com</p>
+      </header>
+
+      <section class="mt-6">
+        <h2 class="text-[15px] font-semibold">Overview</h2>
+        <p class="mt-2 text-[14px] leading-relaxed text-[#5C5B57]">
+          We turn one failing production AI agent workflow into a reproducible, sandboxed test suite graded strictly on observable state, unauthorized tool calls, and step bounds—without relying on LLM-as-a-judge opinions.
+        </p>
+      </section>
+
+      <section class="mt-6">
+        <h2 class="text-[15px] font-semibold">Exact Deliverables (2-Week Fixed-Scope Pilot)</h2>
+        <ul class="mt-2 space-y-1.5 text-[14px] text-[#5C5B57] list-disc pl-5">
+          <li><strong class="text-[#141413] font-medium">20 to 50 reproducible tasks:</strong> Built from synthetic fixtures or explicitly authorized production traces.</li>
+          <li><strong class="text-[#141413] font-medium">Isolated mock sandbox &amp; deterministic grader:</strong> Verifies final database/API state, approval gates, and idempotency.</li>
+          <li><strong class="text-[#141413] font-medium">2 to 3 model benchmark:</strong> Side-by-side comparison of pass rate, failure modes, latency, and estimated unit cost.</li>
+          <li><strong class="text-[#141413] font-medium">Remediation report &amp; repo handoff:</strong> Ranked fix list (tool guardrails and prompt fixes first) plus full client ownership of custom deliverables.</li>
+        </ul>
+      </section>
+
+      <section class="mt-6">
+        <h2 class="text-[15px] font-semibold mb-3">Commercial Terms</h2>
+        <div class="border border-[#141413]/15 rounded-[6px] divide-y divide-[#141413]/12 text-[13px]">
+          <div class="grid sm:grid-cols-3 p-3 gap-2"><span class="font-medium">Fixed Pilot Fee</span><span class="sm:col-span-2 text-[#5C5B57]">US$2,000 – $5,000 (based on workflow complexity and task count)</span></div>
+          <div class="grid sm:grid-cols-3 p-3 gap-2"><span class="font-medium">Timeline</span><span class="sm:col-span-2 text-[#5C5B57]">10 business days (2 weeks) from kickoff and trace/schema handoff</span></div>
+          <div class="grid sm:grid-cols-3 p-3 gap-2"><span class="font-medium">Payment Schedule</span><span class="sm:col-span-2 text-[#5C5B57]">50% upfront upon signing; 50% upon delivery of final report and repository</span></div>
+          <div class="grid sm:grid-cols-3 p-3 gap-2"><span class="font-medium">Compute &amp; API Costs</span><span class="sm:col-span-2 text-[#5C5B57]">Third-party LLM API and GPU compute billed directly to client or capped in writing</span></div>
+          <div class="grid sm:grid-cols-3 p-3 gap-2"><span class="font-medium">Out of Scope</span><span class="sm:col-span-2 text-[#5C5B57]">Production deployment, 24/7 monitoring, and custom RL model training</span></div>
+          <div class="grid sm:grid-cols-3 p-3 gap-2"><span class="font-medium">Legal &amp; Security</span><span class="sm:col-span-2 text-[#5C5B57]">Mutual NDA and 2-page Pilot Services Agreement ready on request; zero retention of client traces</span></div>
+        </div>
+      </section>
+
+      <footer class="mt-8 pt-4 border-t border-[#141413]/15 flex flex-wrap justify-between gap-2 text-[12px] text-[#5C5B57]">
+        <span>Scope call: hello@rudranlabs.com</span>
+        <span>Public demo: github.com/rudranlabs/agent-reliability-evals</span>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
